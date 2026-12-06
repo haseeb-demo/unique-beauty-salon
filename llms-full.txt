@@ -1,0 +1,41 @@
+# /unique beauty salon/
+
+Canonical Origin: https://haseeb-demo.github.io/unique-beauty-salon
+
+## LLM Resources
+
+- [Full Content](https://haseeb-demo.github.io/unique-beauty-salon/llms-full.txt): Complete page content in markdown format.
+
+---
+
+- **Page:** unique beauty salon | Beauty Salon in Islamabad | /unique beauty salon/
+- **Source:** https://haseeb-demo.github.io/unique-beauty-salon
+- **Description:** Experience professional beauty services at unique beauty salon in Islamabad. Rated 4.6 stars. Book your appointment for haircuts, facials, and eyebrow shaping today.
+
+```yaml
+meta:
+  og:image: https://haseeb-demo.github.io/unique-beauty-salon/_og/s/o_d579f6f81930a184.png
+  og:image:height: "800"
+  og:image:type: image/png
+  og:image:width: "800"
+  twitter:image: https://haseeb-demo.github.io/unique-beauty-salon/_og/s/o_135fdbffdcf9eb29.png
+```
+
+Skip to content
+
+# **unique beauty salon**
+
+Professional beauty and salon services in the heart of Islamabad. Experience premium care in a relaxing environment.
+
+**Book Appointment** **Get Directions**
+
+## **Selected Reviews**
+
+## **Get in Touch**
+
+2nd floor, United plaza, markaz, G-9 Markaz G 9 Markaz G-9, Islamabad
+
+```json
+{"@context":"https://schema.org","@graph":[{"@id":"https://haseeb-demo.github.io/unique-beauty-salon/#website","@type":"WebSite","name":"/unique beauty salon/","url":"https://haseeb-demo.github.io/unique-beauty-salon/"},{"@id":"https://haseeb-demo.github.io/unique-beauty-salon#webpage","@type":"WebPage","description":"Experience professional beauty services at unique beauty salon in Islamabad. Rated 4.6 stars. Book your appointment for haircuts, facials, and eyebrow shaping today.","name":"unique beauty salon | Beauty Salon in Islamabad","url":"https://haseeb-demo.github.io/unique-beauty-salon","isPartOf":{"@id":"https://haseeb-demo.github.io/unique-beauty-salon/#website"},"potentialAction":[{"@type":"ReadAction","target":["https://haseeb-demo.github.io/unique-beauty-salon"]}]}]}
+```
+
